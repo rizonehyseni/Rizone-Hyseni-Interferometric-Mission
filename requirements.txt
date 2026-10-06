@@ -1,0 +1,14 @@
+# Orbit propagation and problem interface (used by the official ESA evaluator)
+heyoka>=7.0
+pygmo>=2.19
+
+# Numerical computing
+numpy>=1.26
+scipy>=1.11
+
+# Plots and image loading (ESA evaluator imports PIL)
+matplotlib>=3.8
+pillow>=10.0
+
+# Testing
+pytest>=8.0
