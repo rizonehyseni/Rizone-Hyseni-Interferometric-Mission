@@ -13,6 +13,3 @@ labels: []
 
 - [ ]
 
-## Faza
-
-<!-- Analiza / Bërthama / Algoritmet bazë / Algoritmet kryesore / Eksperimentet / Raporti -->
