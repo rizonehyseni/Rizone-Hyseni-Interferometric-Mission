@@ -25,3 +25,4 @@ Thumbs.db
 # Large temporary experiment output 
 *.log
 tmp/
+official/
