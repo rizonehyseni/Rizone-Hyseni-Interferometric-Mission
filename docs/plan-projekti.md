@@ -340,7 +340,7 @@ Puna ndahet në 6 faza; çdo fazë mbyllet me një rishikim dhe aprovim para se 
 - Asnjë commit ose pull request nuk bëhet pa aprovim paraprak nga Rizonë Hyseni.
 - **Branch-et:** `tipi/pershkrim-i-shkurter`, p.sh. `feature/simulated-annealing`, `fix/evaluator-cell-rounding`, `docs/complexity-analysis`, `chore/project-setup`. Tipet: `feature`, `fix`, `docs`, `chore`, `refactor`, `test`, `style`, `perf`, `experiment`.
 - **Commit-et** (Conventional Commits): `tipi: përshkrim i shkurtër`, p.sh. `feat: add simulated annealing algorithm`. Rregullat e plota janë te [CONTRIBUTING.md](../CONTRIBUTING.md).
-- Çdo PR mbulon një fazë ose një algoritëm, me testet përkatëse, dhe ndjek template-in e PR-ve.
+- Çdo PR mbulon një fazë ose një algoritëm, me testet përkatëse.
 - Kodi i ESA-s në `problems/` nuk ndryshohet, përveç fix-it të dokumentuar për heyoka.
 
 ## 11. Burimet

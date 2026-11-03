@@ -51,6 +51,12 @@ class IncrementalEvaluator:
         """Rezultati sipas ESA-s: më i keqi nga tri kohët (shuma e 3 planeve)."""
         return self.nonzero.reshape(3, 3).sum(axis=1).min() / self.area
 
+
+    @property
+    def total(self) -> float:
+        """Shuma e fill factor-ëve në të tri kohët; përdoret për të ndarë barazimet."""
+        return self.nonzero.sum() / self.area
+
     def move(self, s: int, state) -> float:
         """Lëviz satelitin s në gjendjen e re (6 vlera) dhe kthen rezultatin e ri."""
         others = self.inside.copy()
