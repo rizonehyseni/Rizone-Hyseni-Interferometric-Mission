@@ -48,6 +48,12 @@ class Tracker:
         self.history.append((self.evaluations, self.elapsed(), score))
         return True
 
+    def count(self, n: int = 1) -> None:
+        """Numëron vlerësime që s'japin zgjidhje të plotë (p.sh. kandidatët e B&B)."""
+        self.evaluations += n
+
+
+
     def done(self) -> bool:
         return self.evaluations >= self.max_evals or self.elapsed() >= self.max_seconds
 
