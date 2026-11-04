@@ -54,6 +54,10 @@ class Tracker:
 
 
 
+    def progress(self) -> float:
+        """Sa është shpenzuar nga buxheti, në [0, 1] (vlerësime ose kohë, cilado më shumë)."""
+        return min(1.0, max(self.evaluations / self.max_evals, self.elapsed() / self.max_seconds))
+
     def done(self) -> bool:
         return self.evaluations >= self.max_evals or self.elapsed() >= self.max_seconds
 
