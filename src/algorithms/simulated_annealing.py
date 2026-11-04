@@ -40,8 +40,13 @@ def simulated_annealing(
     t_end: float = 0.3,
     tie_weight: float = 0.3,
     restart_prob: float = 0.1,
+    proposer=None,
+    name: str = "simulated_annealing",
 ) -> Result:
-    """SA nga x0; pa x0 fillon nga Greedy (200 kandidatë), brenda të njëjtit buxhet."""
+    """SA nga x0; pa x0 fillon nga Greedy (200 kandidatë), brenda të njëjtit buxhet.
+
+    `proposer(state, rng)` zëvendëson propozimin bazë; e përdor algoritmi hibrid.
+    """
     tracker = Tracker(max_evals, max_seconds)
     if x0 is None:
         start = greedy(instance, rng, candidates=200, max_seconds=max_seconds)
@@ -54,7 +59,8 @@ def simulated_annealing(
         temperature = t_start * (t_end / t_start) ** tracker.progress() / ev.area
         s = rng.integers(instance.n_sat)
         old = ev.states[s].copy()
-        score = ev.move(s, propose(old, rng, restart_prob))
+        new = proposer(old, rng) if proposer else propose(old, rng, restart_prob)
+        score = ev.move(s, new)
         new_energy = score + tie_weight * ev.total
         delta = new_energy - energy
         if delta >= 0 or rng.random() < math.exp(delta / temperature):
@@ -63,4 +69,4 @@ def simulated_annealing(
         else:
             tracker.count()
             ev.move(s, old)
-    return tracker.result("simulated_annealing", instance.name)
+    return tracker.result(name, instance.name)
