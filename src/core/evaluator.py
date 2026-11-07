@@ -57,6 +57,11 @@ class IncrementalEvaluator:
         """Shuma e fill factor-ëve në të tri kohët; përdoret për të ndarë barazimet."""
         return self.nonzero.sum() / self.area
 
+    @property
+    def time_values(self) -> np.ndarray:
+        """Shuma e fill factor-ëve të tri planeve për secilën kohë t = 0, 1, 2."""
+        return self.nonzero.reshape(3, 3).sum(axis=1) / self.area
+
     def move(self, s: int, state) -> float:
         """Lëviz satelitin s në gjendjen e re (6 vlera) dhe kthen rezultatin e ri."""
         others = self.inside.copy()
