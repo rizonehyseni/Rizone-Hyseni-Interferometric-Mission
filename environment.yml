@@ -9,5 +9,4 @@ dependencies:
   - pillow
   - heyoka.py>=7
   - pygmo
-  - jupyter
   - pytest
