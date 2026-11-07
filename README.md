@@ -124,10 +124,6 @@ pytest
 
 92 teste kontrollojnë çdo modul kundrejt vlerësuesit zyrtar të ESA-s.
 
-## Kontributi
-
-Shih [CONTRIBUTING.md](CONTRIBUTING.md) për emërtimin e degëve, formatin e commit-eve dhe procesin e PR-ve.
-
 ## Licenca
 
 Kodi i projektit ka licencë MIT (shih `LICENSE`). Kodi zyrtar i ESA-s në `problems/` ruan licencën e vet origjinale.
