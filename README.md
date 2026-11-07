@@ -1,6 +1,6 @@
 # DAA-Projekt: SpOC 3 Interferometric Mission
 
-Zgjidhje në Python për sfidën e ESA-s [SpOC 3 Challenge 2: Interferometric Mission](https://optimize.esa.int/challenge/spoc-3-interferometric-mission/About) (GECCO 2024), e realizuar për lëndën *Dizajni dhe Analiza e Algoritmeve*. Plani i plotë i projektit është te [docs/plan-projekti.md](docs/plan-projekti.md).
+Zgjidhje në Python për sfidën e ESA-s [SpOC 3 Challenge 2: Interferometric Mission](https://optimize.esa.int/challenge/spoc-3-interferometric-mission/About) (GECCO 2024), e realizuar për lëndën *Dizajni dhe Analiza e Algoritmeve*.
 
 Qëllimi është të zgjidhen pozicionet dhe shpejtësitë fillestare të N satelitëve rreth një anijeje kryesore (*mothership*) që ndodhet në një orbitë Tokë–Hënë. Formacioni matet në t = 0, pas 1 dhe pas 2 periudhave orbitale. Në secilën matje duhet të ketë sa më shumë distanca të ndryshme mes satelitëve (*baselines*, sipas parimit të vizoreve Golomb) në rrafshet XY, XZ dhe YZ. Rezultati është matja më e dobët nga të tri.
 
@@ -114,7 +114,6 @@ results/
   best/          zgjidhjet më të mira, të verifikuara me ESA-n
 analysis/        grafikët
 tests/           testet me pytest
-docs/            plani i projektit
 ```
 
 ## Testet
