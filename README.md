@@ -101,7 +101,14 @@ python -m src.experiments.run --algorithms hybrid --instances large-observatory-
 
 # rinxehja e përsëritur nga zgjidhja më e mirë (4 raunde × 5 min)
 python -m src.experiments.reheat --instance large-observatory-in-dro --start results/long/large-observatory-in-dro/hybrid --rounds 4 --seconds 300
+
+# matja empirike e kompleksitetit kohor sipas N (~2 min): results/complexity.json dhe grafiku
+python -m src.experiments.complexity
 ```
+
+![Kompleksiteti kohor i algoritmeve](analysis/figures/complexity.png)
+
+Grafiku (a) tregon që një hap i vlerësuesit inkremental është rreth 9 herë më i lirë se vlerësimi i plotë i ESA-s. Grafiku (b) mat kohën e çdo algoritmi për një sasi pune fikse, ndërsa N rritet nga 5 në 160. Grafiku (c) tregon rritjen eksponenciale të Branch & Bound në rastin më të keq.
 
 ## Struktura e repository-t
 
@@ -127,7 +134,7 @@ tests/           testet me pytest
 pytest
 ```
 
-92 teste kontrollojnë çdo modul kundrejt vlerësuesit zyrtar të ESA-s.
+96 teste kontrollojnë çdo modul kundrejt vlerësuesit zyrtar të ESA-s.
 
 ## Licenca
 
