@@ -50,6 +50,10 @@ Krahasimi i algoritmeve me 10 seed × 60 s për çdo instancë (më i miri nga 1
 
 Hibridi e zgjidh problemin kryesor: matrica M (9×6) që lidh gjendjen fillestare me pozicionet në t = 0, 1, 2 ka vlera singulare nga ~47 deri në ~0.2, ndaj një ndryshim i rastësishëm i gjendjes e hedh satelitin jashtë rrjetës. Pseudo-inversi M⁺ e kthen një lëvizje të dëshiruar në pozicione në gjendjen që e realizon. Rinxehja e përsëritur ([src/experiments/reheat.py](src/experiments/reheat.py)) e nis hibridin disa herë nga zgjidhja më e mirë me temperaturë të ulët dhe me energjinë *soft-min*, që përmirëson para së gjithash matjen më të dobët.
 
+## Raporti
+
+Raporti teknik i plotë, me modelin matematikor, analizën e algoritmeve dhe rezultatet, është te [docs/Raporti-Misioni-Interferometrik.pdf](docs/Raporti-Misioni-Interferometrik.pdf).
+
 ## Instalimi
 
 Me [Miniforge](https://github.com/conda-forge/miniforge) (e rekomanduar):
@@ -113,6 +117,7 @@ results/
   reheat/        raundet e rinxehjes
   best/          zgjidhjet më të mira, të verifikuara me ESA-n
 analysis/        grafikët
+docs/            raporti teknik (PDF)
 tests/           testet me pytest
 ```
 
